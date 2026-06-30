@@ -1,0 +1,41 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  color: black;
+  transition: 0.3s;
+}
+
+body.dark {
+  background: #1e1e1e;
+  color: white;
+}
+
+body.dark .navbar {
+  background: #111;
+}
+
+body.dark input,
+body.dark select {
+  background: #333;
+  color: white;
+  border: 1px solid #555;
+}
+
+body.dark .transaction-card {
+  background: #2d2d2d;
+  color: white;
+}
+
+body.dark button {
+  color: white;
+}
+
+#root {
+  min-height: 100vh;
+}

@@ -1,0 +1,19 @@
+.filter-buttons{
+display:flex;
+justify-content:center;
+gap:15px;
+margin-bottom:25px;
+}
+
+.filter-buttons button{
+padding:10px 20px;
+background:royalblue;
+color:white;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+.filter-buttons button:hover{
+background:#1d4ed8;
+}
